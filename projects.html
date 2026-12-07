@@ -777,6 +777,7 @@ footer,
   }
 }
 </style>
+  <link rel="stylesheet" href="site.css?v=20261207">
 </head>
 
 <body data-world="guide">
@@ -837,21 +838,31 @@ footer,
 
 <!-- NAVIGATION -->
 
-<nav>
-  <a class="nav-logo" href="index.html">
-    Salah <span>E.</span>
-  </a>
-
-  <ul class="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="projects.html" class="active">Projects</a></li>
-    <li><a href="awards.html">Awards</a></li>
-    <li><a href="publications.html">Publications</a></li>
-    <li><a href="skills.html">Skills</a></li>
-    <li><a href="contact.html">Contact</a></li>
-  </ul>
-</nav>
+<header class="site-header">
+  <div class="site-identity">
+    <a class="site-brand" href="index.html" aria-label="Salah Esmaeiligoujar, home">
+      <span class="brand-seal" aria-hidden="true">SE</span>
+      <span class="brand-copy"><strong>Salah Esmaeiligoujar</strong><small>Research · Design · Learning</small></span>
+    </a>
+    <div class="site-social" aria-label="Social links">
+      <a href="https://www.linkedin.com/in/salah-esmaeili-3a0834b3">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=P2xdJTwAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="mailto:salah@gatech.edu">Email</a>
+    </div>
+  </div>
+  <nav class="primary-nav" aria-label="Main navigation">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+    <ul class="nav-links" id="primary-navigation">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="awards.html">Awards</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
 
 <!-- PAGE HEADER -->
 
@@ -889,7 +900,7 @@ footer,
       Across four fictional evenings, decide what the sign should say and see who
       gets to stay, who has to wait, and who has to ask.
     </p>
-    <a href="Room_204.html" class="proj-link">Open the interactive prototype →</a>
+    <a href="Room_204.html" class="proj-link">Open the interactive prototype </a>
   </div>
 </section>
 
@@ -1216,7 +1227,7 @@ footer,
         Also featured at UF Interface Teaching 2026.
       </p>
 
-      <a href="#" class="proj-link">View details →</a>
+      <a href="#" class="proj-link">View details </a>
 
     </div>
   </div>
@@ -1268,7 +1279,7 @@ footer,
         target="_blank"
         rel="noopener"
         class="proj-link">
-        View publication →
+        View publication 
       </a>
 
     </div>
@@ -1340,7 +1351,7 @@ footer,
         Learning Sciences 2026, Irvine, CA
       </p>
 
-      <a href="#" class="proj-link">View details →</a>
+      <a href="#" class="proj-link">View details </a>
 
     </div>
 
@@ -1424,7 +1435,7 @@ footer,
         target="_blank"
         rel="noopener"
         style="display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.4rem;background:var(--teal);color:white;border-radius:8px;font-size:.82rem;font-weight:700;text-decoration:none;">
-        Visit Project Website →
+        Visit Project Website 
       </a>
 
     </div>
@@ -2420,5 +2431,6 @@ window.addEventListener("DOMContentLoaded", function () {
 });
 </script>
 
+  <script src="site.js?v=20261207" defer></script>
 </body>
 </html>

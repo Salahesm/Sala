@@ -67,20 +67,34 @@ footer{border-top:1px solid var(--border);padding:1.5rem 3rem;display:flex;justi
   footer{flex-direction:column;gap:0.5rem;text-align:center}
 }
 </style>
+  <link rel="stylesheet" href="site.css?v=20261207">
 </head>
 <body>
-<nav>
-  <a class="nav-logo" href="index.html">Salah <span>E.</span></a>
-  <ul class="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="about.html" class="active">About</a></li>
-    <li><a href="projects.html">Projects</a></li>
-    <li><a href="awards.html">Awards</a></li>
-    <li><a href="publications.html">Publications</a></li>
-    <li><a href="skills.html">Skills</a></li>
-    <li><a href="contact.html">Contact</a></li>
-  </ul>
-</nav>
+<header class="site-header">
+  <div class="site-identity">
+    <a class="site-brand" href="index.html" aria-label="Salah Esmaeiligoujar, home">
+      <span class="brand-seal" aria-hidden="true">SE</span>
+      <span class="brand-copy"><strong>Salah Esmaeiligoujar</strong><small>Research · Design · Learning</small></span>
+    </a>
+    <div class="site-social" aria-label="Social links">
+      <a href="https://www.linkedin.com/in/salah-esmaeili-3a0834b3">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=P2xdJTwAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="mailto:salah@gatech.edu">Email</a>
+    </div>
+  </div>
+  <nav class="primary-nav" aria-label="Main navigation">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+    <ul class="nav-links" id="primary-navigation">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active" aria-current="page">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="awards.html">Awards</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
 
 <div class="page-hero">
   <div class="ph-inner">
@@ -109,8 +123,8 @@ footer{border-top:1px solid var(--border);padding:1.5rem 3rem;display:flex;justi
 
     <div class="about-text">
       <h2 class="reveal">Educational technologist at the intersection of AI, games, and human learning.</h2>
-      <p class="reveal" style="transition-delay:0.05s">I'm a PhD student in Educational Technology at the University of Florida's College of Education, working in the CLASS Lab under the supervision of Dr. Seyedahmad Rahimi. My research sits at the crossroads of artificial intelligence, game-based learning, and intelligent assessment — designing tools that make learning more effective, engaging, and equitable.</p>
-      <p class="reveal" style="transition-delay:0.1s">Before coming to UF, I earned my M.A. from Allameh Tabataba'i University in Tehran — where I ranked #1 in my cohort and was recognized as the best graduate student — and my B.S. in Learning Sciences from Tabriz University. Along the way, I worked as a project manager for a nationwide educational event in Iran, an assessment manager at the Ministry of Education, and an educational consultant for teachers and students.</p>
+      <p class="reveal" style="transition-delay:0.05s">I am a PhD student in Digital Media at Georgia Tech, where I work with the CLASS Lab and Dr. Seyedahmad Rahimi. My research explores how AI, educational games, and assessment can support learning while keeping people’s ideas and decisions at the center.</p>
+      <p class="reveal" style="transition-delay:0.1s">Before coming to Georgia Tech, I studied Educational Technology at the University of Florida. I earned my M.A. in Educational Technology from Allameh Tabataba’i University and my B.S. in Learning Sciences from Tabriz University. My earlier work included educational assessment, teacher support, and learning design.</p>
       <p class="reveal" style="transition-delay:0.15s">I'm currently a Research Assistant at Georgia Institute of Technology. I'm researching about AI-powered educational tools, stealth assessment, and productive failure pedagogy. I've presented my work at AIED, ICLS, AECT, AERA, and FERA — and I serve as a peer reviewer for the British Journal of Educational Technology, Creativity Research Journal, and ISLS annual meetings.</p>
 
       
@@ -223,5 +237,6 @@ const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target
 document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
 window.addEventListener('load',()=>document.querySelectorAll('.reveal').forEach(el=>{if(el.getBoundingClientRect().top<window.innerHeight)el.classList.add('visible')}));
 </script>
+  <script src="site.js?v=20261207" defer></script>
 </body>
 </html>

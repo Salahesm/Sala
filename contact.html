@@ -71,20 +71,34 @@ footer{border-top:1px solid var(--border);padding:1.5rem 3rem;display:flex;justi
   footer{flex-direction:column;gap:0.5rem;text-align:center}
 }
 </style>
+  <link rel="stylesheet" href="site.css?v=20261207">
 </head>
 <body>
-<nav>
-  <a class="nav-logo" href="index.html">Salah <span>E.</span></a>
-  <ul class="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="projects.html">Projects</a></li>
-    <li><a href="awards.html">Awards</a></li>
-    <li><a href="publications.html">Publications</a></li>
-    <li><a href="skills.html">Skills</a></li>
-    <li><a href="contact.html" class="active">Contact</a></li>
-  </ul>
-</nav>
+<header class="site-header">
+  <div class="site-identity">
+    <a class="site-brand" href="index.html" aria-label="Salah Esmaeiligoujar, home">
+      <span class="brand-seal" aria-hidden="true">SE</span>
+      <span class="brand-copy"><strong>Salah Esmaeiligoujar</strong><small>Research · Design · Learning</small></span>
+    </a>
+    <div class="site-social" aria-label="Social links">
+      <a href="https://www.linkedin.com/in/salah-esmaeili-3a0834b3">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=P2xdJTwAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="mailto:salah@gatech.edu">Email</a>
+    </div>
+  </div>
+  <nav class="primary-nav" aria-label="Main navigation">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+    <ul class="nav-links" id="primary-navigation">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="awards.html">Awards</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
+</header>
 
 <div class="page-hero">
   <div class="ph-inner">
@@ -148,7 +162,7 @@ footer{border-top:1px solid var(--border);padding:1.5rem 3rem;display:flex;justi
         </select>
       </div>
       <div class="form-group"><label>Message</label><textarea name="message" placeholder="Tell me about your project or question..."></textarea></div>
-      <button class="submit-btn" type="submit">Send Message →</button>
+      <button class="submit-btn" type="submit">Send Message </button>
       <p class="form-note">Or email directly at <a href="mailto:salahsmaeili71@gmail.com" style="color:var(--blue)">salah@gatech.edu</a></p>
         </form>
     </div>
@@ -164,5 +178,6 @@ const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target
 document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
 window.addEventListener('load',()=>document.querySelectorAll('.reveal').forEach(el=>{if(el.getBoundingClientRect().top<window.innerHeight)el.classList.add('visible')}));
 </script>
+  <script src="site.js?v=20261207" defer></script>
 </body>
 </html>
