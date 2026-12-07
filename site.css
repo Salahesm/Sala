@@ -149,3 +149,11 @@ input,textarea,select{border-radius:6px!important;border-color:#d6dce5!important
   .section-heading-row{align-items:flex-start;flex-direction:column}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+/* Keep the Projects page on the same clean canvas as the rest of the portfolio. */
+#world-backdrop,#world-veil{display:none!important}
+body[data-world]{background:#fff!important;background-image:none!important}
+body[data-world] .page-hero{background:var(--lavender)!important}
+body[data-world] .project-card{background:#fff!important}
+#room-204{display:block!important;min-height:0!important}
+#room-204 .proj-body{max-width:none!important;padding:2rem!important}
