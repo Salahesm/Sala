@@ -262,3 +262,10 @@ body[data-world] .project-card{background:#fff!important}
  .skill-detail-body{padding-left:2.65rem}
  .skill-groups{grid-template-columns:1fr}
 }
+
+
+/* Remove residual boxed treatments in the editorial lists. */
+.projects-page .proj-cat{padding:0!important;background:transparent!important;border:0!important;border-radius:0!important}
+.publications-page .pub-stats .ps{border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important}
+.publications-page .tab-bar{border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important}
+.publications-page .tab{border-radius:0!important;box-shadow:none!important}
