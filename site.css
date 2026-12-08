@@ -269,3 +269,13 @@ body[data-world] .project-card{background:#fff!important}
 .publications-page .pub-stats .ps{border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important}
 .publications-page .tab-bar{border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important}
 .publications-page .tab{border-radius:0!important;box-shadow:none!important}
+
+
+/* Publication counts and category controls as open, unboxed rows. */
+.publications-page .publication-counts{display:flex!important;align-items:baseline;justify-content:space-between;gap:1rem 2rem;margin:0 0 2rem!important;padding:1rem 0!important;border:0!important;border-bottom:1px solid var(--line)!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.publications-page .publication-counts span{display:flex;align-items:baseline;gap:.45rem;color:#68778b;font-size:.75rem;font-weight:600;letter-spacing:.015em}
+.publications-page .publication-counts strong{color:var(--navy);font-size:1.5rem;font-weight:750}
+.publications-page .publication-tabs{display:flex;align-items:center;gap:1.4rem;overflow-x:auto;margin:0 0 1.2rem!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.publications-page .publication-tabs .tab{flex:0 0 auto;padding:.85rem 0!important;border:0!important;border-bottom:3px solid transparent!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;color:#637188!important;font:600 .86rem var(--body-font)!important;white-space:nowrap;cursor:pointer}
+.publications-page .publication-tabs .tab.active{color:var(--navy)!important;border-bottom-color:var(--yellow)!important}
+@media(max-width:760px){.publications-page .publication-counts{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}.publications-page .publication-tabs{gap:1rem}}

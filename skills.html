@@ -3,12 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Skills — Salah Esmaeiligoujar</title>
+<title>Awards — Salah Esmaeiligoujar</title>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#f0f6fa;--white:#ffffff;--navy:#0a2540;--blue:#1a6fa8;--teal:#0e9c8a;--teal-light:#e0f5f2;--blue-light:#deeef9;--muted:#4a6580;--border:rgba(10,37,64,0.1);--border2:rgba(10,37,64,0.16);--sans:'Plus Jakarta Sans',system-ui,sans-serif;}
-html{scroll-behavior:smooth}
+:root{--bg:#f0f6fa;--white:#ffffff;--navy:#0a2540;--blue:#1a6fa8;--teal:#0e9c8a;--teal-light:#e0f5f2;--blue-light:#deeef9;--muted:#4a6580;--border:rgba(10,37,64,0.1);--sans:'Plus Jakarta Sans',system-ui,sans-serif;}
 body{font-family:var(--sans);background:var(--bg);color:var(--navy);font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased}
 nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1rem 3rem;background:rgba(240,246,250,0.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
 .nav-logo{font-size:1rem;font-weight:700;color:var(--navy);text-decoration:none}
@@ -16,95 +15,55 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 .nav-links{display:flex;gap:0.25rem;list-style:none}
 .nav-links a{font-size:0.78rem;font-weight:500;letter-spacing:0.04em;text-decoration:none;color:var(--muted);padding:0.4rem 0.9rem;border-radius:6px;transition:background 0.2s,color 0.2s}
 .nav-links a:hover,.nav-links a.active{background:var(--blue-light);color:var(--blue)}
-
 .page-hero{padding:8rem 3rem 4rem;background:linear-gradient(160deg,#deeef9 0%,#e0f5f2 100%);position:relative;overflow:hidden}
-.page-hero::after{content:'Skills';position:absolute;right:-1rem;bottom:-2rem;font-size:clamp(5rem,10vw,9rem);font-weight:700;color:rgba(10,37,64,0.04);letter-spacing:-0.04em;pointer-events:none;line-height:1}
+.page-hero::after{content:'Awards';position:absolute;right:-1rem;bottom:-2rem;font-size:clamp(5rem,10vw,9rem);font-weight:700;color:rgba(10,37,64,0.04);letter-spacing:-0.04em;pointer-events:none;line-height:1}
 .ph-inner{max-width:1100px;margin:0 auto;position:relative;z-index:1}
 .breadcrumb{font-size:0.75rem;color:var(--muted);margin-bottom:1rem}
 .breadcrumb a{color:var(--blue);text-decoration:none}
 h1{font-size:clamp(2rem,4vw,3.2rem);font-weight:700;color:var(--navy);letter-spacing:-0.03em;margin-bottom:0.8rem}
 .ph-sub{font-size:0.95rem;color:var(--muted);max-width:580px;line-height:1.8}
-
 main{max-width:1100px;margin:0 auto;padding:4rem 3rem}
 
-/* SECTION LABEL */
-.sec-label{font-size:0.68rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--teal);margin-bottom:0.5rem}
-.sec-title{font-size:1.15rem;font-weight:700;color:var(--navy);margin-bottom:1.5rem;letter-spacing:-0.01em}
+.awards-summary{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:3.5rem}
+.aw-stat{background:var(--white);border:1px solid var(--border);border-radius:12px;padding:1.5rem;text-align:center}
+.aw-stat .n{font-size:2.2rem;font-weight:700;color:var(--blue);line-height:1}
+.aw-stat .l{font-size:0.72rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:0.07em;margin-top:0.4rem}
 
-/* CARD */
-.card{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:2rem}
+.award-card{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:2rem;margin-bottom:1rem;display:grid;grid-template-columns:64px 1fr;gap:1.5rem;align-items:start;transition:box-shadow 0.2s,transform 0.2s}
+.award-card:hover{box-shadow:0 6px 28px rgba(10,37,64,0.09);transform:translateY(-2px)}
+.award-badge{width:52px;height:52px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0}
+.award-badge.gold{background:linear-gradient(135deg,#fff3cd,#ffe08a)}
+.award-badge.blue{background:var(--blue-light)}
+.award-badge.teal{background:var(--teal-light)}
+.aw-year{font-size:0.68rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--teal);margin-bottom:0.35rem}
+.aw-title{font-size:1rem;font-weight:700;color:var(--navy);margin-bottom:0.4rem;line-height:1.35}
+.aw-body{font-size:0.85rem;color:var(--muted);line-height:1.7}
 
-/* GRID LAYOUTS */
-.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-bottom:1.5rem}
-.grid-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.5rem;margin-bottom:1.5rem}
-.grid-full{margin-bottom:1.5rem}
+.section-divider{font-size:0.72rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--teal);margin:3rem 0 1.5rem;padding-bottom:0.5rem;border-bottom:2px solid var(--teal-light)}
 
-/* RESEARCH SKILLS — pill list style */
-.skill-category{margin-bottom:1.8rem}
-.skill-category:last-child{margin-bottom:0}
-.skill-cat-label{font-size:0.72rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--blue);margin-bottom:0.8rem;display:flex;align-items:center;gap:0.6rem}
-.skill-cat-label::after{content:'';flex:1;height:1px;background:var(--border)}
-.skill-pills{display:flex;flex-wrap:wrap;gap:0.5rem}
-.pill{font-size:0.78rem;font-weight:500;padding:0.4rem 0.9rem;border-radius:100px;border:1px solid var(--border2);color:var(--muted);background:var(--bg);transition:all 0.2s;cursor:default}
-.pill:hover{background:var(--blue-light);color:var(--blue);border-color:rgba(26,111,168,0.3)}
-.pill.t{border-color:rgba(14,156,138,0.25);color:var(--teal);background:var(--teal-light)}
-.pill.t:hover{background:#b8e8e1;border-color:var(--teal)}
-.pill.b{border-color:rgba(26,111,168,0.25);color:var(--blue);background:var(--blue-light)}
-.pill.b:hover{background:#c4dff4;border-color:var(--blue)}
-
-/* LANGUAGES */
-.lang-item{display:flex;align-items:center;justify-content:space-between;padding:0.9rem 1rem;border-radius:10px;background:var(--bg);margin-bottom:0.6rem;border:1px solid var(--border)}
-.lang-item:last-child{margin-bottom:0}
-.lang-name{font-size:0.9rem;font-weight:600;color:var(--navy)}
-.lang-level{font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:0.25rem 0.75rem;border-radius:100px}
-.lang-level.native{background:var(--teal-light);color:var(--teal)}
-.lang-level.fluent{background:var(--blue-light);color:var(--blue)}
-
-/* MEMBER LIST */
-.member-list{list-style:none;display:flex;flex-direction:column;gap:0}
-.member-item{display:grid;grid-template-columns:52px 1fr;align-items:center;gap:0.8rem;padding:0.9rem 0;border-bottom:1px solid var(--border)}
-.member-item:last-child{border-bottom:none}
-.member-abbr{width:44px;height:44px;border-radius:10px;background:var(--blue-light);display:flex;align-items:center;justify-content:center;font-size:0.68rem;font-weight:800;color:var(--blue);letter-spacing:0.04em;text-align:center;line-height:1.2}
-.member-abbr.t{background:var(--teal-light);color:var(--teal)}
-.member-name{font-size:0.82rem;color:var(--muted);line-height:1.4}
-.member-name strong{color:var(--navy);font-weight:600;display:block;font-size:0.85rem}
-
-/* REVIEW LIST */
-.review-list{list-style:none;display:flex;flex-direction:column;gap:0.6rem}
-.review-item{display:flex;align-items:flex-start;gap:0.8rem;padding:0.8rem 1rem;background:var(--bg);border-radius:8px;border-left:3px solid var(--blue)}
-.review-item.teal{border-left-color:var(--teal)}
-.review-dot{width:6px;height:6px;border-radius:50%;background:var(--blue);flex-shrink:0;margin-top:0.45rem}
-.review-dot.t{background:var(--teal)}
-.review-text{font-size:0.82rem;color:var(--muted);line-height:1.5}
-.review-text strong{color:var(--navy);font-weight:600}
-.review-count{display:inline-block;margin-left:0.4rem;font-size:0.68rem;font-weight:700;padding:0.15rem 0.5rem;border-radius:100px;background:var(--blue-light);color:var(--blue)}
-.review-count.t{background:var(--teal-light);color:var(--teal)}
-
-/* SERVICE CARDS */
-.service-card{padding:1.3rem;background:var(--bg);border-radius:10px;border-left:3px solid var(--teal)}
-.service-card.blue{border-left-color:var(--blue)}
-.service-year{font-size:0.68rem;font-weight:700;color:var(--teal);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.35rem}
-.service-card.blue .service-year{color:var(--blue)}
-.service-name{font-size:0.88rem;font-weight:600;color:var(--navy);margin-bottom:0.3rem}
-.service-desc{font-size:0.8rem;color:var(--muted);line-height:1.6}
+.grants-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem}
+.grant-card{background:var(--white);border:1px solid var(--border);border-radius:12px;padding:1.6rem}
+.grant-amount{font-size:1.4rem;font-weight:700;color:var(--blue);line-height:1;margin-bottom:0.5rem}
+.grant-title{font-size:0.88rem;font-weight:600;color:var(--navy);margin-bottom:0.4rem;line-height:1.4}
+.grant-agency{font-size:0.78rem;color:var(--muted)}
+.grant-period{font-size:0.72rem;font-weight:600;color:var(--teal);margin-top:0.5rem}
 
 footer{border-top:1px solid var(--border);padding:1.5rem 3rem;display:flex;justify-content:space-between;align-items:center;font-size:0.75rem;color:var(--muted);background:var(--white)}
 .reveal{opacity:0;transform:translateY(20px);transition:opacity 0.7s ease,transform 0.7s ease}
 .reveal.visible{opacity:1;transform:none}
-
 @media(max-width:768px){
   nav{padding:0.9rem 1.2rem}
   .nav-links a{padding:0.35rem 0.55rem;font-size:0.7rem}
   .page-hero{padding:7rem 1.5rem 3rem}
   main{padding:2.5rem 1.5rem}
-  .grid-2,.grid-3{grid-template-columns:1fr}
+  .awards-summary{grid-template-columns:repeat(3,1fr)}
+  .award-card{grid-template-columns:1fr}
   footer{flex-direction:column;gap:0.5rem;text-align:center}
 }
 </style>
-  <link rel="stylesheet" href="site.css?v=20261208b">
+  <link rel="stylesheet" href="site.css?v=20261208c">
 </head>
-<body class="skills-page">
-
+<body>
 <header class="site-header">
   <div class="site-identity">
     <a class="site-brand" href="index.html" aria-label="Salah Esmaeiligoujar, home">
@@ -124,8 +83,8 @@ footer{border-top:1px solid var(--border);padding:1.5rem 3rem;display:flex;justi
       <li><a href="about.html">About</a></li>
       <li><a href="projects.html">Projects</a></li>
       <li><a href="publications.html">Publications</a></li>
-      <li><a href="awards.html">Awards</a></li>
-      <li><a href="skills.html" class="active" aria-current="page">Skills</a></li>
+      <li><a href="awards.html" class="active" aria-current="page">Awards</a></li>
+      <li><a href="skills.html">Skills</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
   </nav>
@@ -133,63 +92,124 @@ footer{border-top:1px solid var(--border);padding:1.5rem 3rem;display:flex;justi
 
 <div class="page-hero">
   <div class="ph-inner">
-    <div class="breadcrumb reveal"><a href="index.html">Home</a> / Skills</div>
-    <h1 class="reveal" style="transition-delay:0.05s">Skills & Expertise</h1>
-    <p class="ph-sub reveal" style="transition-delay:0.1s">A few of the approaches and tools I draw on in research, design, teaching, and service.</p>
+    <div class="breadcrumb reveal"><a href="index.html">Home</a> / Awards</div>
+    <h1 class="reveal" style="transition-delay:0.05s">Awards & Recognition</h1>
+    <p class="ph-sub reveal" style="transition-delay:0.1s">Academic honors, fellowships, and research grants recognizing contributions to educational technology and AI in education.</p>
   </div>
 </div>
 
 <main>
-  <section class="skills-intro" aria-label="How I work">
-    <p class="skills-kicker">How I work</p>
-    <p>I bring research, design, and teaching together. The methods and tools below are the ones I return to when I’m trying to understand a learning experience, make an idea tangible, or learn from the people using it.</p>
-  </section>
+  <div class="awards-summary reveal">
+    <div class="aw-stat"><div class="n">9</div><div class="l">Total Awards</div></div>
+    <div class="aw-stat"><div class="n">3</div><div class="l">Best Paper / Poster</div></div>
+    <div class="aw-stat"><div class="n">3</div><div class="l">Research Grants</div></div>
+  </div>
 
-  <section class="skills-accordion" aria-label="Skills and experience">
-    <details class="skill-detail" open>
-      <summary><span class="skill-number">01</span><span class="skill-heading">Research, design & assessment</span><span class="skill-prompt">Explore this area</span></summary>
-      <div class="skill-detail-body">
-        <p class="skill-story">I use a mix of methods to study how people learn and to shape experiences around what they need.</p>
-        <div class="skill-groups">
-          <div><h3>Methods</h3><p>Systematic reviews · Qualitative research · Quantitative research</p></div>
-          <div><h3>Design & assessment</h3><p>Instructional design · Educational assessment · Usability testing · UX research · Rubric design · Stealth assessment</p></div>
-          <div><h3>Areas I work in</h3><p>AI in education · Critical thinking · Game-based learning · Creativity and learning</p></div>
-        </div>
-      </div>
-    </details>
+  <div class="section-divider reveal">Awards & Honors</div>
 
-    <details class="skill-detail">
-      <summary><span class="skill-number">02</span><span class="skill-heading">Tools I use to make and analyze</span><span class="skill-prompt">Explore this area</span></summary>
-      <div class="skill-detail-body">
-        <p class="skill-story">My toolset shifts with the question—sometimes I’m analyzing data, sometimes prototyping an interaction, and sometimes organizing what people said.</p>
-        <div class="skill-groups">
-          <div><h3>AI & data</h3><p>Prompt engineering · AI tool design · R for statistics · SPSS</p></div>
-          <div><h3>Design & web</h3><p>Figma · HTML and CSS · GitHub · Augmented reality</p></div>
-          <div><h3>Qualitative and productivity tools</h3><p>NVivo · Google Workspace · Microsoft Office</p></div>
-        </div>
-      </div>
-    </details>
+  <div class="award-card reveal">
+    <div class="award-badge gold">🥇</div>
+    <div>
+      <div class="aw-year">2025 — FERA Conference</div>
+      <div class="aw-title">Best Poster Award</div>
+      <div class="aw-body">Florida Educational Research Association (FERA) Annual Conference, Fort Myers, FL. Ercan, D., Rahimi, S., Esmaeiligoujar, S., Babaee, M., & Gao, R. — <em>Designing an AI-powered Platform to Support Teachers in Creating Algebra Problems for Productive Failure Teaching in K-12 Classes.</em></div>
+    </div>
+  </div>
 
-    <details class="skill-detail">
-      <summary><span class="skill-number">03</span><span class="skill-heading">Languages, communities & service</span><span class="skill-prompt">Explore this area</span></summary>
-      <div class="skill-detail-body">
-        <p class="skill-story">My work has grown through conversations across languages and research communities.</p>
-        <div class="skill-groups">
-          <div><h3>Languages</h3><p>English (fluent) · Persian / Farsi (native) · Kurdish (native)</p></div>
-          <div><h3>Professional communities</h3><p>Association for Educational Communications and Technology (AECT) · American Educational Research Association (AERA) · International Society of the Learning Sciences (ISLS) · Iranian Association of Educational Technology (IAET) · Organization for Educational Research and Planning (OREP)</p></div>
-          <div><h3>Peer review</h3><p>British Journal of Educational Technology · Creativity Research Journal · Journal of Research on Technology in Education · ISLS Annual Meeting (2024: 4 manuscripts; 2025: 9; 2026: 5)</p></div>
-          <div><h3>Volunteering</h3><p><strong>STEM on the Lawn, University of Florida (2025):</strong> helped with hands-on STEM outreach. <strong>Top Teaching Methods Festival, Tehran (2018):</strong> reviewed teaching approaches submitted by educators.</p></div>
-        </div>
-      </div>
-    </details>
-  </section>
+  <div class="award-card reveal" style="transition-delay:0.05s">
+    <div class="award-badge blue">📑</div>
+    <div>
+      <div class="aw-year">2025 — AIED Conference · Palermo, Italy</div>
+      <div class="aw-title">Late Breaking Results Best Paper Nomination</div>
+      <div class="aw-body">International Conference on Artificial Intelligence in Education (AIED 2025). Rahimi, S., Ercan, D., Gao, R., Esmaeiligoujar, S., et al. — <em>ProductiveMath: A Generative-AI-Powered App to Support Productive Failure Teaching.</em> (pp. 344–351). Springer Nature Switzerland.</div>
+    </div>
+  </div>
+
+  <div class="award-card reveal" style="transition-delay:0.1s">
+    <div class="award-badge teal">🏅</div>
+    <div>
+      <div class="aw-year">2025 — UF College of Education Research Symposium</div>
+      <div class="aw-title">Best Paper Runner-Up Award</div>
+      <div class="aw-body">University of Florida College of Education Research Symposium, Gainesville, FL. Ercan, D., Rahimi, S., Esmaeiligoujar, S., Babaee, M., & Gao, R. — <em>Fail Forward: Designing a Platform to Support Productive Failure in the Classroom.</em></div>
+    </div>
+  </div>
+
+  <div class="award-card reveal" style="transition-delay:0.15s">
+    <div class="award-badge blue">🎓</div>
+    <div>
+      <div class="aw-year">2024 — University of Florida</div>
+      <div class="aw-title">The Fenton Family Scholarship</div>
+      <div class="aw-body">Awarded by the University of Florida in recognition of academic excellence and research contributions in the College of Education.</div>
+    </div>
+  </div>
+
+  <div class="award-card reveal" style="transition-delay:0.2s">
+    <div class="award-badge teal">🎤</div>
+    <div>
+      <div class="aw-year">2024 — AECT International Convention</div>
+      <div class="aw-title">Presidential Presentation</div>
+      <div class="aw-body">Selected for Presidential Presentation at the Association for Educational Communications and Technology (AECT) 2024 International Convention — one of the highest honors at the conference.</div>
+    </div>
+  </div>
+
+  <div class="award-card reveal" style="transition-delay:0.25s">
+    <div class="award-badge gold">⭐</div>
+    <div>
+      <div class="aw-year">2017 — Allameh Tabataba'i University</div>
+      <div class="aw-title">Best Student Award — Graduate Student Excellence</div>
+      <div class="aw-body">Recognized as the top graduate student in the Educational Technology program at Allameh Tabataba'i University, Tehran, Iran.</div>
+    </div>
+  </div>
+
+  <div class="award-card reveal" style="transition-delay:0.3s">
+    <div class="award-badge blue">🥇</div>
+    <div>
+      <div class="aw-year">2016 — Allameh Tabataba'i University</div>
+      <div class="aw-title">Ranked #1 Candidate in Educational Technology Program</div>
+      <div class="aw-body">Ranked first among all candidates in the Educational Technology doctoral program at Allameh Tabataba'i University.</div>
+    </div>
+  </div>
+
+  <div class="award-card reveal" style="transition-delay:0.35s">
+    <div class="award-badge teal">🏆</div>
+    <div>
+      <div class="aw-year">2014 — National Entrance Examination</div>
+      <div class="aw-title">Ranked #1 Among 20,221 Applicants</div>
+      <div class="aw-body">Achieved the top rank among 20,221 educational sciences applicants in the entrance examination for Iranian universities — a nationwide competitive achievement.</div>
+    </div>
+  </div>
+
+  <div class="award-card reveal" style="transition-delay:0.4s">
+    <div class="award-badge gold">🥉</div>
+    <div>
+      <div class="aw-year">2014 — Scientific Students' Olympiad</div>
+      <div class="aw-title">Bronze Medal — 3rd Place</div>
+      <div class="aw-body">Awarded the bronze medal (3rd place) in the Scientific Students' Olympiad, recognizing outstanding academic achievement in the sciences.</div>
+    </div>
+  </div>
+
+  <div class="section-divider reveal">Research Grants</div>
+
+  <div class="grants-grid">
+    <div class="grant-card reveal" style="transition-delay:0.08s">
+      <div class="grant-amount">20M Rial</div>
+      <div class="grant-title">Master Thesis Research Grant: The Effect of Kahoot! As a Game-Based Environment on Student's Learning and Motivation</div>
+      <div class="grant-agency">Agency: Iran's National Elites Foundation</div>
+      <div class="grant-period">February – May 2017</div>
+    </div>
+    <div class="grant-card reveal" style="transition-delay:0.16s">
+      <div class="grant-amount">80M Rial</div>
+      <div class="grant-title">Using Web-Based Collaborative Learning Platforms to Promote Learning and Motivation: A Case Study of Tehran's 12th District Schools</div>
+      <div class="grant-agency">Agency: Tehran Education Department</div>
+      <div class="grant-period">October 2018 – May 2019</div>
+    </div>
+  </div>
 </main>
 
 <footer>
   <span>© 2026 Salah Esmaeiligoujar · Georgia Institute of Technology</span>
   <span><a href="index.html" style="color:var(--blue);text-decoration:none">← Back to Home</a></span>
 </footer>
-
 <script>
 const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')}),{threshold:0.08});
 document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));

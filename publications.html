@@ -102,14 +102,14 @@ footer{border-top:1px solid var(--border);padding:1.5rem 3rem;display:flex;justi
 </div>
 
 <main>
-  <div class="pub-stats reveal">
-    <div class="ps"><div class="n">7</div><div class="l">Journal Articles</div></div>
-    <div class="ps"><div class="n">3</div><div class="l">Books & Chapters</div></div>
-    <div class="ps"><div class="n">13+</div><div class="l">Proceedings</div></div>
-    <div class="ps"><div class="n">3</div><div class="l">Under Review</div></div>
+  <div class="publication-counts reveal" aria-label="Publication totals">
+    <span><strong>7</strong> Journal articles</span>
+    <span><strong>3</strong> Books and chapters</span>
+    <span><strong>13+</strong> Conference proceedings</span>
+    <span><strong>3</strong> Manuscripts under review</span>
   </div>
 
-  <div class="tab-bar reveal" style="transition-delay:0.05s">
+  <div class="tab-bar publication-tabs reveal" style="transition-delay:0.05s">
     <button class="tab active" onclick="show('j',this)">Journal Articles</button>
     <button class="tab" onclick="show('r',this)">Under Review</button>
     <button class="tab" onclick="show('b',this)">Books & Chapters</button>

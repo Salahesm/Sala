@@ -3,11 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact — Salah Esmaeiligoujar</title>
+<title>Skills — Salah Esmaeiligoujar</title>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{--bg:#f0f6fa;--white:#ffffff;--navy:#0a2540;--blue:#1a6fa8;--teal:#0e9c8a;--teal-light:#e0f5f2;--blue-light:#deeef9;--muted:#4a6580;--border:rgba(10,37,64,0.1);--border2:rgba(10,37,64,0.16);--sans:'Plus Jakarta Sans',system-ui,sans-serif;}
+html{scroll-behavior:smooth}
 body{font-family:var(--sans);background:var(--bg);color:var(--navy);font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased}
 nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1rem 3rem;background:rgba(240,246,250,0.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
 .nav-logo{font-size:1rem;font-weight:700;color:var(--navy);text-decoration:none}
@@ -15,65 +16,95 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 .nav-links{display:flex;gap:0.25rem;list-style:none}
 .nav-links a{font-size:0.78rem;font-weight:500;letter-spacing:0.04em;text-decoration:none;color:var(--muted);padding:0.4rem 0.9rem;border-radius:6px;transition:background 0.2s,color 0.2s}
 .nav-links a:hover,.nav-links a.active{background:var(--blue-light);color:var(--blue)}
+
 .page-hero{padding:8rem 3rem 4rem;background:linear-gradient(160deg,#deeef9 0%,#e0f5f2 100%);position:relative;overflow:hidden}
-.page-hero::after{content:'Hello';position:absolute;right:-1rem;bottom:-2rem;font-size:clamp(5rem,10vw,9rem);font-weight:700;color:rgba(10,37,64,0.04);letter-spacing:-0.04em;pointer-events:none;line-height:1}
+.page-hero::after{content:'Skills';position:absolute;right:-1rem;bottom:-2rem;font-size:clamp(5rem,10vw,9rem);font-weight:700;color:rgba(10,37,64,0.04);letter-spacing:-0.04em;pointer-events:none;line-height:1}
 .ph-inner{max-width:1100px;margin:0 auto;position:relative;z-index:1}
 .breadcrumb{font-size:0.75rem;color:var(--muted);margin-bottom:1rem}
 .breadcrumb a{color:var(--blue);text-decoration:none}
 h1{font-size:clamp(2rem,4vw,3.2rem);font-weight:700;color:var(--navy);letter-spacing:-0.03em;margin-bottom:0.8rem}
 .ph-sub{font-size:0.95rem;color:var(--muted);max-width:580px;line-height:1.8}
+
 main{max-width:1100px;margin:0 auto;padding:4rem 3rem}
 
-.contact-layout{display:grid;grid-template-columns:1fr 1.1fr;gap:3rem;align-items:start}
+/* SECTION LABEL */
+.sec-label{font-size:0.68rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--teal);margin-bottom:0.5rem}
+.sec-title{font-size:1.15rem;font-weight:700;color:var(--navy);margin-bottom:1.5rem;letter-spacing:-0.01em}
 
-.contact-info h2{font-size:1.5rem;font-weight:700;color:var(--navy);letter-spacing:-0.02em;margin-bottom:1rem;line-height:1.3}
-.contact-info p{font-size:0.9rem;color:var(--muted);line-height:1.85;margin-bottom:2rem}
+/* CARD */
+.card{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:2rem}
 
-.contact-links{display:flex;flex-direction:column;gap:0.75rem}
-.clink{display:flex;align-items:center;gap:1rem;padding:1.1rem 1.3rem;background:var(--white);border:1px solid var(--border);border-radius:12px;text-decoration:none;color:var(--navy);transition:border-color 0.2s,box-shadow 0.2s,transform 0.2s}
-.clink:hover{border-color:rgba(26,111,168,0.35);box-shadow:0 4px 18px rgba(10,37,64,0.08);transform:translateX(4px)}
-.clink-icon{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
-.clink-icon.blue{background:var(--blue-light)}
-.clink-icon.teal{background:var(--teal-light)}
-.clink-body{}
-.clink-label{font-size:0.68rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:0.15rem}
-.clink-val{font-size:0.88rem;font-weight:600;color:var(--blue)}
+/* GRID LAYOUTS */
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-bottom:1.5rem}
+.grid-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.5rem;margin-bottom:1.5rem}
+.grid-full{margin-bottom:1.5rem}
 
-.open-to{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:2rem;margin-top:2rem}
-.ot-label{font-size:0.68rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--teal);margin-bottom:1.2rem}
-.ot-items{display:flex;flex-direction:column;gap:0.7rem}
-.ot-item{display:flex;align-items:center;gap:0.8rem;font-size:0.85rem;color:var(--muted)}
-.ot-item::before{content:'✓';width:22px;height:22px;border-radius:6px;background:var(--teal-light);color:var(--teal);display:flex;align-items:center;justify-content:center;font-size:0.72rem;font-weight:700;flex-shrink:0;line-height:22px;text-align:center}
+/* RESEARCH SKILLS — pill list style */
+.skill-category{margin-bottom:1.8rem}
+.skill-category:last-child{margin-bottom:0}
+.skill-cat-label{font-size:0.72rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--blue);margin-bottom:0.8rem;display:flex;align-items:center;gap:0.6rem}
+.skill-cat-label::after{content:'';flex:1;height:1px;background:var(--border)}
+.skill-pills{display:flex;flex-wrap:wrap;gap:0.5rem}
+.pill{font-size:0.78rem;font-weight:500;padding:0.4rem 0.9rem;border-radius:100px;border:1px solid var(--border2);color:var(--muted);background:var(--bg);transition:all 0.2s;cursor:default}
+.pill:hover{background:var(--blue-light);color:var(--blue);border-color:rgba(26,111,168,0.3)}
+.pill.t{border-color:rgba(14,156,138,0.25);color:var(--teal);background:var(--teal-light)}
+.pill.t:hover{background:#b8e8e1;border-color:var(--teal)}
+.pill.b{border-color:rgba(26,111,168,0.25);color:var(--blue);background:var(--blue-light)}
+.pill.b:hover{background:#c4dff4;border-color:var(--blue)}
 
-.contact-form-box{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:2.5rem}
-.cf-title{font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:0.4rem}
-.cf-sub{font-size:0.82rem;color:var(--muted);margin-bottom:2rem}
-.form-group{margin-bottom:1.2rem}
-label{display:block;font-size:0.75rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted);margin-bottom:0.5rem}
-input,textarea,select{width:100%;padding:0.75rem 1rem;background:var(--bg);border:1px solid var(--border2);border-radius:8px;font-family:var(--sans);font-size:0.88rem;color:var(--navy);transition:border-color 0.2s,box-shadow 0.2s;outline:none;resize:vertical}
-input:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(26,111,168,0.1)}
-textarea{min-height:130px}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.submit-btn{width:100%;padding:0.9rem;background:var(--blue);color:var(--white);border:none;border-radius:8px;font-family:var(--sans);font-size:0.88rem;font-weight:700;cursor:pointer;transition:background 0.2s;margin-top:0.5rem}
-.submit-btn:hover{background:#155d8f}
-.form-note{font-size:0.75rem;color:var(--muted);text-align:center;margin-top:0.8rem}
+/* LANGUAGES */
+.lang-item{display:flex;align-items:center;justify-content:space-between;padding:0.9rem 1rem;border-radius:10px;background:var(--bg);margin-bottom:0.6rem;border:1px solid var(--border)}
+.lang-item:last-child{margin-bottom:0}
+.lang-name{font-size:0.9rem;font-weight:600;color:var(--navy)}
+.lang-level{font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:0.25rem 0.75rem;border-radius:100px}
+.lang-level.native{background:var(--teal-light);color:var(--teal)}
+.lang-level.fluent{background:var(--blue-light);color:var(--blue)}
+
+/* MEMBER LIST */
+.member-list{list-style:none;display:flex;flex-direction:column;gap:0}
+.member-item{display:grid;grid-template-columns:52px 1fr;align-items:center;gap:0.8rem;padding:0.9rem 0;border-bottom:1px solid var(--border)}
+.member-item:last-child{border-bottom:none}
+.member-abbr{width:44px;height:44px;border-radius:10px;background:var(--blue-light);display:flex;align-items:center;justify-content:center;font-size:0.68rem;font-weight:800;color:var(--blue);letter-spacing:0.04em;text-align:center;line-height:1.2}
+.member-abbr.t{background:var(--teal-light);color:var(--teal)}
+.member-name{font-size:0.82rem;color:var(--muted);line-height:1.4}
+.member-name strong{color:var(--navy);font-weight:600;display:block;font-size:0.85rem}
+
+/* REVIEW LIST */
+.review-list{list-style:none;display:flex;flex-direction:column;gap:0.6rem}
+.review-item{display:flex;align-items:flex-start;gap:0.8rem;padding:0.8rem 1rem;background:var(--bg);border-radius:8px;border-left:3px solid var(--blue)}
+.review-item.teal{border-left-color:var(--teal)}
+.review-dot{width:6px;height:6px;border-radius:50%;background:var(--blue);flex-shrink:0;margin-top:0.45rem}
+.review-dot.t{background:var(--teal)}
+.review-text{font-size:0.82rem;color:var(--muted);line-height:1.5}
+.review-text strong{color:var(--navy);font-weight:600}
+.review-count{display:inline-block;margin-left:0.4rem;font-size:0.68rem;font-weight:700;padding:0.15rem 0.5rem;border-radius:100px;background:var(--blue-light);color:var(--blue)}
+.review-count.t{background:var(--teal-light);color:var(--teal)}
+
+/* SERVICE CARDS */
+.service-card{padding:1.3rem;background:var(--bg);border-radius:10px;border-left:3px solid var(--teal)}
+.service-card.blue{border-left-color:var(--blue)}
+.service-year{font-size:0.68rem;font-weight:700;color:var(--teal);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.35rem}
+.service-card.blue .service-year{color:var(--blue)}
+.service-name{font-size:0.88rem;font-weight:600;color:var(--navy);margin-bottom:0.3rem}
+.service-desc{font-size:0.8rem;color:var(--muted);line-height:1.6}
 
 footer{border-top:1px solid var(--border);padding:1.5rem 3rem;display:flex;justify-content:space-between;align-items:center;font-size:0.75rem;color:var(--muted);background:var(--white)}
 .reveal{opacity:0;transform:translateY(20px);transition:opacity 0.7s ease,transform 0.7s ease}
 .reveal.visible{opacity:1;transform:none}
+
 @media(max-width:768px){
   nav{padding:0.9rem 1.2rem}
   .nav-links a{padding:0.35rem 0.55rem;font-size:0.7rem}
   .page-hero{padding:7rem 1.5rem 3rem}
   main{padding:2.5rem 1.5rem}
-  .contact-layout{grid-template-columns:1fr}
-  .form-row{grid-template-columns:1fr}
+  .grid-2,.grid-3{grid-template-columns:1fr}
   footer{flex-direction:column;gap:0.5rem;text-align:center}
 }
 </style>
-  <link rel="stylesheet" href="site.css?v=20261208b">
+  <link rel="stylesheet" href="site.css?v=20261208c">
 </head>
-<body>
+<body class="skills-page">
+
 <header class="site-header">
   <div class="site-identity">
     <a class="site-brand" href="index.html" aria-label="Salah Esmaeiligoujar, home">
@@ -94,85 +125,71 @@ footer{border-top:1px solid var(--border);padding:1.5rem 3rem;display:flex;justi
       <li><a href="projects.html">Projects</a></li>
       <li><a href="publications.html">Publications</a></li>
       <li><a href="awards.html">Awards</a></li>
-      <li><a href="skills.html">Skills</a></li>
-      <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+      <li><a href="skills.html" class="active" aria-current="page">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
     </ul>
   </nav>
 </header>
 
 <div class="page-hero">
   <div class="ph-inner">
-    <div class="breadcrumb reveal"><a href="index.html">Home</a> / Contact</div>
-    <h1 class="reveal" style="transition-delay:0.05s">Get In Touch</h1>
-    <p class="ph-sub reveal" style="transition-delay:0.1s">Open to research collaborations, speaking invitations, and conversations about AI in education, game-based learning, and intelligent assessment.</p>
+    <div class="breadcrumb reveal"><a href="index.html">Home</a> / Skills</div>
+    <h1 class="reveal" style="transition-delay:0.05s">Skills & Expertise</h1>
+    <p class="ph-sub reveal" style="transition-delay:0.1s">A few of the approaches and tools I draw on in research, design, teaching, and service.</p>
   </div>
 </div>
 
 <main>
-  <div class="contact-layout">
-    <div>
-      <div class="contact-info reveal">
-        <h2>Let's build something meaningful together.</h2>
-        <p>Whether you're a researcher, educator, or institution interested in AI-powered learning tools or educational technology research, I'd love to connect.</p>
-      </div>
+  <section class="skills-intro" aria-label="How I work">
+    <p class="skills-kicker">How I work</p>
+    <p>I bring research, design, and teaching together. The methods and tools below are the ones I return to when I’m trying to understand a learning experience, make an idea tangible, or learn from the people using it.</p>
+  </section>
 
-      <div class="contact-links reveal" style="transition-delay:0.05s">
-        <a href="mailto:salah@gatech.edu" class="clink">
-          <div class="clink-icon blue">✉️</div>
-          <div class="clink-body"><div class="clink-label">Email</div><div class="clink-val">salah@gatech.edu</div></div>
-        </a>
-        <a href="https://www.linkedin.com/in/salah-esmaeili-3a0834b3" target="_blank" class="clink">
-          <div class="clink-icon blue">🔗</div>
-          <div class="clink-body"><div class="clink-label">LinkedIn</div><div class="clink-val">linkedin.com/in/imsalah</div></div>
-        </a>
-        <a href="https://scholar.google.com/citations?user=P2xdJTwAAAAJ&hl=en" target="_blank" class="clink">
-          <div class="clink-icon teal">📚</div>
-          <div class="clink-body"><div class="clink-label">Google Scholar</div><div class="clink-val">View publication record</div></div>
-        </a>
-      </div>
-
-      <div class="open-to reveal" style="transition-delay:0.1s">
-        <div class="ot-label">Open To</div>
-        <div class="ot-items">
-          <div class="ot-item">Research collaborations in AI & education</div>
-          <div class="ot-item">Conference speaking & presentations</div>
-          <div class="ot-item">Peer review invitations</div>
-          <div class="ot-item">Consulting on EdTech tool design</div>
-          <div class="ot-item">Internship & postdoc conversations</div>
+  <section class="skills-accordion" aria-label="Skills and experience">
+    <details class="skill-detail" open>
+      <summary><span class="skill-number">01</span><span class="skill-heading">Research, design & assessment</span><span class="skill-prompt">Explore this area</span></summary>
+      <div class="skill-detail-body">
+        <p class="skill-story">I use a mix of methods to study how people learn and to shape experiences around what they need.</p>
+        <div class="skill-groups">
+          <div><h3>Methods</h3><p>Systematic reviews · Qualitative research · Quantitative research</p></div>
+          <div><h3>Design & assessment</h3><p>Instructional design · Educational assessment · Usability testing · UX research · Rubric design · Stealth assessment</p></div>
+          <div><h3>Areas I work in</h3><p>AI in education · Critical thinking · Game-based learning · Creativity and learning</p></div>
         </div>
       </div>
-    </div>
+    </details>
 
-    <div class="contact-form-box reveal" style="transition-delay:0.1s">
-      <div class="cf-title">Send a Message</div>
-      <div class="cf-sub">Fill out the form and I'll get back to you as soon as possible.</div>
-      <form action="https://formspree.io/f/mojbzgon" method="POST">
-        <div class="form-row">
-<div class="form-group"><label>First Name</label><input type="text" name="first_name" placeholder="Jane"></div>
-<div class="form-group"><label>Last Name</label><input type="text" name="last_name" placeholder="Smith"></div>
+    <details class="skill-detail">
+      <summary><span class="skill-number">02</span><span class="skill-heading">Tools I use to make and analyze</span><span class="skill-prompt">Explore this area</span></summary>
+      <div class="skill-detail-body">
+        <p class="skill-story">My toolset shifts with the question—sometimes I’m analyzing data, sometimes prototyping an interaction, and sometimes organizing what people said.</p>
+        <div class="skill-groups">
+          <div><h3>AI & data</h3><p>Prompt engineering · AI tool design · R for statistics · SPSS</p></div>
+          <div><h3>Design & web</h3><p>Figma · HTML and CSS · GitHub · Augmented reality</p></div>
+          <div><h3>Qualitative and productivity tools</h3><p>NVivo · Google Workspace · Microsoft Office</p></div>
+        </div>
       </div>
-      <div class="form-group"><label>Email Address</label><input type="email" name="email" placeholder="jane@example.com"></div>
-      <div class="form-group"><label>Topic</label>
-        <select name="topic">
-          <option>Research Collaboration</option>
-          <option>Speaking Invitation</option>
-          <option>Peer Review</option>
-          <option>EdTech Consulting</option>
-          <option>General Inquiry</option>
-        </select>
+    </details>
+
+    <details class="skill-detail">
+      <summary><span class="skill-number">03</span><span class="skill-heading">Languages, communities & service</span><span class="skill-prompt">Explore this area</span></summary>
+      <div class="skill-detail-body">
+        <p class="skill-story">My work has grown through conversations across languages and research communities.</p>
+        <div class="skill-groups">
+          <div><h3>Languages</h3><p>English (fluent) · Persian / Farsi (native) · Kurdish (native)</p></div>
+          <div><h3>Professional communities</h3><p>Association for Educational Communications and Technology (AECT) · American Educational Research Association (AERA) · International Society of the Learning Sciences (ISLS) · Iranian Association of Educational Technology (IAET) · Organization for Educational Research and Planning (OREP)</p></div>
+          <div><h3>Peer review</h3><p>British Journal of Educational Technology · Creativity Research Journal · Journal of Research on Technology in Education · ISLS Annual Meeting (2024: 4 manuscripts; 2025: 9; 2026: 5)</p></div>
+          <div><h3>Volunteering</h3><p><strong>STEM on the Lawn, University of Florida (2025):</strong> helped with hands-on STEM outreach. <strong>Top Teaching Methods Festival, Tehran (2018):</strong> reviewed teaching approaches submitted by educators.</p></div>
+        </div>
       </div>
-      <div class="form-group"><label>Message</label><textarea name="message" placeholder="Tell me about your project or question..."></textarea></div>
-      <button class="submit-btn" type="submit">Send Message </button>
-      <p class="form-note">Or email directly at <a href="mailto:salahsmaeili71@gmail.com" style="color:var(--blue)">salah@gatech.edu</a></p>
-        </form>
-    </div>
-  </div>
+    </details>
+  </section>
 </main>
 
 <footer>
   <span>© 2026 Salah Esmaeiligoujar · Georgia Institute of Technology</span>
   <span><a href="index.html" style="color:var(--blue);text-decoration:none">← Back to Home</a></span>
 </footer>
+
 <script>
 const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')}),{threshold:0.08});
 document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
